@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+.tabela-principal {
+  width: 350px;
+  border: 1px solid black;
+}
+
+.tabela-principal th,
+.tabela-principal td {
+  border: 1px solid black;
+  padding: 6px;
+  font-size: 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.referencia-cell {
+  font-weight: bold;
+  text-align: center;
+}
+
+.subtabela {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.subtabela th,
+.subtabela td {
+  border: 1px solid black;
+  padding: 4px;
+  font-size: 13px;
+  text-align: left;
+}
